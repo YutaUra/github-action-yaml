@@ -1,5 +1,11 @@
 # github-action-yaml
 
+## 0.0.69
+
+### Patch Changes
+
+- 6eac828: Update dependency @types/node to v22.20.7
+
 ## 0.0.68
 
 ### Patch Changes
