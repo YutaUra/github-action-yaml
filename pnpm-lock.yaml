@@ -9,8 +9,8 @@ importers:
   .:
     dependencies:
       '@schemastore/github-action':
-        specifier: 0.0.6
-        version: 0.0.6
+        specifier: 1.0.5
+        version: 1.0.5
       commander:
         specifier: 12.1.0
         version: 12.1.0
@@ -673,8 +673,8 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@schemastore/github-action@0.0.6':
-    resolution: {integrity: sha512-493EZr41jHt1hQm3sUX6s7CiYpgmQ/6kVMe7w4Jqv1vI4R+HbM+qnmGYcYhmKY2o54G0rbw3vsSXqrGLAk3V3Q==}
+  '@schemastore/github-action@1.0.5':
+    resolution: {integrity: sha512-F8TkV5bqmRaxf7IurXJMt/Qe05VsgBtTD5BXqA30pK5XZU0J/J4jMUaPQyCi3UvZvj03lWBXR8nbReza8UIXNw==}
 
   '@tsconfig/strictest@2.0.9':
     resolution: {integrity: sha512-CbwIySRXoGapLZYXqQHF15cg0wQImJa25Ynmubb7816vnHqTdQrmQlSbZxkJrrBusHLbF1kFbNVn8XtxmQ3EpQ==}
@@ -1711,7 +1711,7 @@ snapshots:
   '@rollup/rollup-win32-x64-msvc@4.60.2':
     optional: true
 
-  '@schemastore/github-action@0.0.6': {}
+  '@schemastore/github-action@1.0.5': {}
 
   '@tsconfig/strictest@2.0.9': {}
 
