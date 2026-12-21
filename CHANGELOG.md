@@ -1,5 +1,11 @@
 # github-action-yaml
 
+## 0.0.71
+
+### Patch Changes
+
+- 48ca4be: Update all non-major npm dependencies
+
 ## 0.0.70
 
 ### Patch Changes
