@@ -23,7 +23,7 @@
     "@changesets/cli": "2.31.1",
     "@tsconfig/strictest": "2.0.9",
     "@types/node": "22.20.8",
-    "rimraf": "6.1.5",
+    "rimraf": "6.1.6",
     "tsup": "8.5.1",
     "tsx": "4.23.16",
     "typescript": "5.9.3"
