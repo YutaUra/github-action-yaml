@@ -1,5 +1,11 @@
 # github-action-yaml
 
+## 0.0.72
+
+### Patch Changes
+
+- 8557a80: Update dependency rimraf to v6.1.6
+
 ## 0.0.71
 
 ### Patch Changes
